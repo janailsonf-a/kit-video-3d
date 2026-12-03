@@ -47,7 +47,7 @@ Testado no Linux (as ferramentas também tratam o Windows). Depois de instalar, 
 ### 1. Clonar e instalar o motor
 
 ```bash
-git clone <URL-deste-repositório> kit-video-3d
+git clone https://github.com/janailsonf-a/kit-video-3d.git
 cd kit-video-3d
 npm install            # instala o motor (three.js e puppeteer-core); pequeno, não baixa navegador
 ```
