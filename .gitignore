@@ -1,0 +1,70 @@
+# ---------------------------------------------------------------
+# Segredos e chaves (NUNCA vão para o repositório)
+# ---------------------------------------------------------------
+.env
+.env.*
+!.env.example
+.youtube/
+client_secret*.json
+*secret*
+*token*
+*.pem
+*.key
+.claude/settings.local.json
+
+# ---------------------------------------------------------------
+# Dependências, instalações locais e arquivos de execução
+# ---------------------------------------------------------------
+node_modules/
+.voz/
+dist/
+.render.lock
+*.log
+.serve*
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# ---------------------------------------------------------------
+# Vídeos do criador: só os dois exemplos do kit vão para o GitHub
+# ---------------------------------------------------------------
+projects/*
+!projects/exemplo-casa/
+!projects/exemplo-asfalto/
+
+# Qualquer render (vídeo, quadros, capa) fica fora, inclusive nos exemplos
+render/
+
+# Áudio e tempos gerados pela voz: fora, menos nos exemplos
+narracao.mp3
+narracao.wav
+frases.json
+palavras.json
+voz.json
+!projects/exemplo-casa/narracao.wav
+!projects/exemplo-casa/frases.json
+!projects/exemplo-casa/palavras.json
+!projects/exemplo-casa/voz.json
+!projects/exemplo-asfalto/narracao.wav
+!projects/exemplo-asfalto/frases.json
+!projects/exemplo-asfalto/palavras.json
+!projects/exemplo-asfalto/voz.json
+
+# ---------------------------------------------------------------
+# Configuração pessoal do canal (modelos em templates/)
+# ---------------------------------------------------------------
+config/canal.json
+config/voz.json
+
+# ---------------------------------------------------------------
+# Pacotes de terceiros: cada pessoa baixa com `npm run baixar`
+# (ficam só o LEIA-ME e a calibragem de cada pacote, pacote.json)
+# ---------------------------------------------------------------
+assets/modelos/*
+!assets/modelos/LEIA-ME.md
+!assets/modelos/*/
+assets/modelos/*/*
+!assets/modelos/*/pacote.json
+assets/sons/efeitos/
+assets/sons/musica/

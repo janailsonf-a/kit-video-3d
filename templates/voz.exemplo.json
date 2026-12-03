@@ -1,0 +1,5 @@
+{
+  "provedor": "kokoro",
+  "kokoro": { "voz": "pf_dora", "velocidade": 1.0 },
+  "elevenlabs": { "voiceId": "" }
+}

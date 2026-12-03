@@ -1,0 +1,14 @@
+{
+  "nome": "NASA 3D Resources",
+  "fonte": "https://github.com/nasa/NASA-3D-Resources",
+  "licenca": "NASA (sem copyright; cite a NASA, sem sugerir endosso)",
+  "credito": "Modelos 3D: NASA 3D Resources (github.com/nasa/NASA-3D-Resources)",
+  "escala": 1,
+  "girar": 0,
+  "escalas": {
+    "landsat-8": 0.35,
+    "terra": 0.0004,
+    "ace": 0.011,
+    "hubble": 0.0114
+  }
+}

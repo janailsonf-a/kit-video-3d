@@ -1,0 +1,2 @@
+Aqui ficam config/canal.json (identidade do canal) e config/voz.json (voz escolhida). O agente cria os dois na primeira vez.
+Os dois são pessoais e não vão para o repositório (.gitignore). Modelos: templates/canal.exemplo.json e templates/voz.exemplo.json.
